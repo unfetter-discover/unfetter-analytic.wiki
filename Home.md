@@ -14,7 +14,7 @@ The first release is Unfetter Analytic, a reference implementation that provides
 Unfetter Analytic is comprised of a Windows system as the target machine, and a set of [Docker](<a href="https://www.docker.com/products/overview" target="_blank">) containers.  Please see the [Setup Instructions](setup) for more details.
 
 # The Architecture
-For a deep dive of Unfetter Analytic, please see the <a href="analytic-architecture.html">Architecture</a> page. To get started playing, just go our Unfetter Analytic <a href="https://github.com/unfetter-analytic/unfetter" target="_blank">page on GitHub</a>
+For a deep dive of Unfetter Analytic, please see the [Architecture](architecture) page. To get started playing, just go our Unfetter Analytic <a href="https://github.com/unfetter-analytic/unfetter" target="_blank">page on GitHub</a>
 
 # Getting Involved
 For any bug or feature requests, please <a href="https://github.com/unfetter-analytic/unfetter/issues">open an issue in GitHub.</a>
