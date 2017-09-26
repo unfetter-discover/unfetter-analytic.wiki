@@ -1,18 +1,13 @@
 Setup PageThe Unfetter Analytic server side system is built using Docker to easily spin up containers for running each of the desired applications.  
-These instructions show how to setup the Windows Victim system with Vagrant. Services will be configured and started, Windows event
-logs and Sysmon data will be forwarded and ingested, and Kibana dashboards will be running, analytics will run and alerts will be pushed to 
-Unfetter-Discover.
 
-The Unfetter Analytic system was tested on Windows 7 Professional and Windows 10 Home host operating systems (OSes) using
-VirtualBox. However, any OS that supports Vagrant should work, since both systems run in virtual machines (VMs).
+These instructions show how to setup the Windows Victim system with Vagrant. Services will be configured and started, Windows event logs and Sysmon data will be forwarded and ingested, and Kibana dashboards will be running, analytics will run and alerts will be pushed to Unfetter-Discover.
+
+The Unfetter Analytic system was tested on Windows 7 Professional and Windows 10 Home host operating systems (OSes) using VirtualBox. However, any OS that supports Vagrant should work, since both systems run in virtual machines (VMs).
 
 If using Windows as your host OS we recommend you run a Bash client to interact with Vagrant, but it is not strictly necessary.
 
-Under the main directory, there are two sub-directories: unfetter-analytic and unfetter-windows. The unfetter-analytic system contains a docker-compose.yml
-file for using docker-compose to create the system.  The unfetter-windows directory contains a  Vagrantfile and all the scripts necessary to provision each system. 
-When first starting each VM with <code>vagrant up</code>,
-Vagrant provisioning will go out and install all the software needed for each VM. No software, other than source code,
-is provided in the GitHub project.
+Under the main directory, there are two sub-directories: unfetter-analytic and unfetter-windows. The unfetter-analytic system contains a docker-compose.yml file for using docker-compose to create the system.  The unfetter-windows directory contains a  Vagrantfile and all the scripts necessary to provision each system. 
+When first starting each VM with <code>vagrant up</code>, Vagrant provisioning will go out and install all the software needed for each VM. No software, other than source code, is provided in the GitHub project.
 
 #To install the prerequisites
 - Install <a href="https://www.docker.com/products/overview" target="_blank">Docker</a></li>
@@ -29,7 +24,7 @@ The Windows VM is a Windows 7 32-bit with Microsoft Sysmon and Nxlog installed. 
 There are a number of GitHub projects needed to run the Unfetter Analytic system.  They are all found under <a href="https://www.github.com/unfetter-analytic" target="_blank">www.github.com/unfetter-analytic</a>  
 
 You can easily clone all those projects	in a couple of easy steps:
-<pre><code>mkdir unfetter-analytic;cd unfetter-analytic</code><pre>
+<pre><code>mkdir unfetter-analytic;cd unfetter-analytic</code></pre>
 						
 To clone all the projects, just use this script:
 <pre><code>curl -s https://api.github.com/orgs/unfetter-analytic/repos\?per_page\=200 | perl -ne 'print "$1\n" if (/"clone_url": "([^"]+)/)' | xargs -n 1 git clone
