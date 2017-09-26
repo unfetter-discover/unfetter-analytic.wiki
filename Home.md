@@ -13,8 +13,6 @@
         The <a href="https://car.mitre.org" target="_blank">CAR</a> is an effort to document and share analytic ideas and lessons
         learned. Each CAR analytic is framed by the ATT&amp;CK&trade; behavior(s) it is trying to identify.
     </p>
-<div class="row center">
-<div class="col s12">
 
     <p>
         Unfetter is a project designed to help network defenders, cyber security professionals, and decision makers identify and
@@ -35,11 +33,11 @@
 
 
 <div align="left">
-<h2><i class="material-icons">launch</i> Getting Started</h2>
+# Getting Started
 Unfetter Analytic is comprised of a <a href="https://www.vagrantup.com/" target="_blank">Vagrant</a> virtual machine image and a set of Docker containers. You will need to install <a href="https://www.vagrantup.com/" target="_blank">Vagrant</a> and <a href="https://www.virtualbox.com/" target="_blank">VirtualBox</a> and and <a href="https://www.docker.com/products/overview" target="_blank"> download the files from this GitHub project.  Please see the <a href="analytic-setup.html">Setup Instructions</a> for more details.
 
-<h2><i class="material-icons">code</i> The System</h2>
+# The Architecture
 For a deep dive of Unfetter Analytic, please see the <a href="analytic-architecture.html">Architecture</a> page. To get started playing, just go our Unfetter Analytic <a href="https://github.com/unfetter-analytic/unfetter" target="_blank">page on GitHub</a>
-<h2><i class="material-icons">bug_report</i> Bugs and Requests</h2>
+# Getting Involved
     For any bug or feature requests, please <a href="https://github.com/unfetter-analytic/unfetter/issues">open an issue in GitHub.</a>
 
