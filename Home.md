@@ -11,7 +11,7 @@ The first release is Unfetter Analytic, a reference implementation that provides
 
 
 # Getting Started
-Unfetter Analytic is comprised of a <a href="https://www.vagrantup.com/" target="_blank">Vagrant</a> virtual machine image and a set of Docker containers. You will need to install <a href="https://www.vagrantup.com/" target="_blank">Vagrant</a> and <a href="https://www.virtualbox.com/" target="_blank">VirtualBox</a> and and <a href="https://www.docker.com/products/overview" target="_blank"> download the files from this GitHub project.  Please see the <a href="analytic-setup.html">Setup Instructions</a> for more details.
+Unfetter Analytic is comprised of a Windows system as the target machine, and a set of [Docker] (<a href="https://www.docker.com/products/overview" target="_blank">) containers.  Please see the [Setup Instructions](setup) for more details.
 
 # The Architecture
 For a deep dive of Unfetter Analytic, please see the <a href="analytic-architecture.html">Architecture</a> page. To get started playing, just go our Unfetter Analytic <a href="https://github.com/unfetter-analytic/unfetter" target="_blank">page on GitHub</a>
