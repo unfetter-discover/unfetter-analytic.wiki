@@ -1,4 +1,4 @@
-Setup PageThe Unfetter Analytic server side system is built using Docker to easily spin up containers for running each of the desired applications.  
+Setup PageThe Unfetter Analytic server-side system is built using Docker to easily spin up containers for running each of the desired applications.  
 
 These instructions show how to setup the Windows Victim system with Vagrant. Services will be configured and started, Windows event logs and Sysmon data will be forwarded and ingested, and Kibana dashboards will be running, analytics will run and alerts will be pushed to Unfetter-Discover.
 
@@ -6,7 +6,7 @@ The Unfetter Analytic system was tested on Windows 7 Professional and Windows 10
 
 If using Windows as your host OS we recommend you run a Bash client to interact with Vagrant, but it is not strictly necessary.
 
-Under the main directory, there are two sub-directories: unfetter-analytic and unfetter-windows. The unfetter-analytic system contains a docker-compose.yml file for using docker-compose to create the system.  The unfetter-windows directory contains a  Vagrantfile and all the  scripts necessary to provision each system. 
+Under the main directory, there are two sub-directories: unfetter-analytic and unfetter-windows. The unfetter-analytic system contains a docker-compose.yml file for using docker-compose to create the system.  The unfetter-windows directory contains a  Vagrantfile and all the scripts necessary to provision each system. 
 
 When first starting each VM with <code>vagrant up</code>, Vagrant provisioning will go out and install all the software needed for each VM. No software, other than source code, is provided in the GitHub project.
 
@@ -20,7 +20,7 @@ When first starting each VM with <code>vagrant up</code>, Vagrant provisioning w
 # Starting The Server
 The Unfetter Analytic Linux VM contains the ELK stack, Apache Spark, and the Python (PySpark) files that run the analytics.
 
-The Windows VM is a Windows 7 32-bit with Microsoft Sysmon and Nxlog installed. Nxlog is already configured to send logs to Unfetter Analytic. 
+The Windows VM is a Windows 7 32-bit with Microsoft Sysmon and Nxlog installed. NXLog is already configured to send logs to Unfetter Analytic. 
 
 There are a number of GitHub projects needed to run the Unfetter Analytic system.  They are all found under <a href="https://www.github.com/unfetter-analytic" target="_blank">www.github.com/unfetter-analytic</a>  
 
@@ -71,8 +71,9 @@ Navigate back to the window where "vagrant up" was executed. Provisioning should
 The VM can be accessed through the GUI. If you used Modern.ie, then the credentials are "IEUser/Passw0rd!"
 
 It is HIGHLY recommended that if you work with Microsoft Windows, you purchase a licensed copy and build your own Vagrant box file. If you want to make your own base Windows box, this <a href="http://www.hurryupandwait.io/blog/creating-windows-base-images-for-virtualbox-and-hyper-v-using-packer-boxstarter-and-vagrant" target="_blank">webpage</a> has an example.
+
 # Web Interfaces
-Unfetter Analytic provides three interfaces to see your collected data. Kibana provides a full-featured interface to perform					complex searches. You can access it at: <strong>https://localhost</strong>
+Unfetter Analytic provides three interfaces to see your collected data. Kibana provides a full-featured interface to perform complex searches. You can access it at: <strong>https://localhost</strong>
 
 The Elasticsearch head plugin provides a simple interface that allows you to browse through the collected data. It is accessible at: <strong>https://localhost/elasticsearch/_plugin/head</strong>
 
