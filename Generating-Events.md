@@ -5,11 +5,10 @@ Below is an example process to generate an event that will trigger an alert in t
 
 Interact with the Windows VM Graphical User Interface (GUI) and start Powershell as administrator. Run the Powershell command to clear the security event logs: <strong>PS C:\Windows\System32> Clear-EventLog -Logname Security</strong>
 
-To see the events in Elasticsearch you can use either Kibana or the lighter weight Elasticsearch-head plugin. From the browser in your host OS, go to Kibana: <strong> https://localhost</strong> Another option is to use the Elasticsearch-head plugin. Click on the "Browser" tab on the following page:
+To see the events in Elasticsearch you can use either Kibana or the lighter weight Elasticsearch-head plugin. From the browser in your host OS, go to Kibana: <strong> https://localhost:5601</strong> Another option is to use the Elasticsearch-head plugin. Click on the "Browser" tab on the following page:
 
-The results of the analytics are also visible in Unfetter-Discover at <strong>https://localhost/cti-stix-ui/sightings</strong>. <strong>https://localhost/elasticsearch/_plugin/head</strong> Events from the Windows Event Log, as well as Sysmon events, should begin to populate Elasticsearch and be viewable via Kibana or Elasticsearch-head. 
 
-Create new analytics by putthing them in the <strong>unfetter-analytic/unfetter-analytic/analytic-system/src</strong> directory.  A quick ls shows a number of Python files with names similar to CAR_2016_04_002.py. Each of these files is a separate analytic that you can read about in CAR. You can also look at the file itself using a text editor like emacs, vim, or nano.  Create a new analytic.  Then, edit the run.sh file to run the new analytic in the loop.  Stop the docker containers, and rerun them <strong>docker-compose up</strong>.
+Create new analytics by putting them in the <strong>unfetter-analytic/unfetter-analytic/analytic-system/src</strong> directory.  A quick ls shows a number of Python files with names similar to CAR_2016_04_002.py. Each of these files is a separate analytic that you can read about in CAR. You can also look at the file itself using a text editor like emacs, vim, or nano.  Create a new analytic.  Then, edit the run.sh file to run the new analytic in the loop.  Stop the docker containers, and rerun them <strong>docker-compose up</strong>.
 
 Restarting the containers will pull the new run.sh file and start running them.
 
