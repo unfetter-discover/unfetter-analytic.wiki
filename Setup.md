@@ -38,7 +38,7 @@ Wait until Docker has started. There won't be any data until the Windows system 
 
 The running docker container "analytic-system" has the analytics.  If you want to run analytics individually, attach to this container to run them.
 
-#Starting Windows Victim
+# Starting Windows Victim
 
 Setting up the Windows system the first time has a few more steps than setting up the analytic server. You will need a version of Windows 7 that can be created as a box file. There are a few ways to do this, but these instructions will show you how to use <a href="https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/" target="_blank">modern.ie</a> to download an evaluation copy of Windows 7 from Microsoft.
 
