@@ -63,7 +63,7 @@ winrm/config/winrs @{MaxMemoryPerShellMB="300"}
 set winrm/config/client/auth @{Basic="true"}
 %WINRM_EXEC% set winrm/config/service @{AllowUnencrypted="true"}
 %WINRM_EXEC% set winrm/config/service/auth @{Basic="true"}
-
+</code></pre>
 This script is located in unfetter-windows/resources/winrm.cmd on the host OS. After you change the network type in the guest OS the script will be accessible under \\VBOXSVR\vagrant\resources. Either execute it from that location or copy it and paste it into a new .cmd file on the guest OS using Notepad.
 
 Navigate back to the window where "vagrant up" was executed. Provisioning should continue now that Vagrant can communicate with the guest OS. Vagrant will install and configure Sysmon and Nxlog. When it is all done, check the following log file for errors to make sure the Windows machine can see the analytic server: <strong>c:\Program Files\nxlog\data\nxlog.log</strong>
@@ -73,9 +73,4 @@ The VM can be accessed through the GUI. If you used Modern.ie, then the credenti
 It is HIGHLY recommended that if you work with Microsoft Windows, you purchase a licensed copy and build your own Vagrant box file. If you want to make your own base Windows box, this <a href="http://www.hurryupandwait.io/blog/creating-windows-base-images-for-virtualbox-and-hyper-v-using-packer-boxstarter-and-vagrant" target="_blank">webpage</a> has an example.
 
 # Web Interfaces
-Unfetter Analytic provides three interfaces to see your collected data. Kibana provides a full-featured interface to perform complex searches. You can access it at: <strong>https://localhost</strong>
-
-The Elasticsearch head plugin provides a simple interface that allows you to browse through the collected data. It is accessible at: <strong>https://localhost/elasticsearch/_plugin/head</strong>
-
-The Unfetter-Discover system is avilable at <strong>https://localhost/unfetter-discover</strong>
-Next, learn to <a href="analytic-events.html">Generate Events</a>
+Unfetter Analytic provides three interfaces to see your collected data. Kibana provides a full-featured interface to perform complex searches. You can access it at: <strong>http://localhost:5601</strong>
