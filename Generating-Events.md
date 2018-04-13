@@ -1,5 +1,5 @@
 
-Unfetter Analytic uses a Windows VM to generate interesting events such as process creation, user logins, and network connections.The events are shipped to the Unfetter Analytic server, Logstash is used to ingest them into Elasticsearch, and then Apache Spark is used to run an analytic that generates new events (generally either alerts or items for situational awareness).
+Unfetter Analytic uses a Windows VM to generate interesting events such as process creation, user logins, and network connections. The events are shipped to the Unfetter Analytic server, Logstash is used to ingest them into Elasticsearch, and then Apache Spark is used to run an analytic that generates new events (generally either alerts or items for situational awareness).
 
 Below is an example process to generate an event that will trigger an alert in the Windows VM.
 
@@ -15,7 +15,10 @@ Restarting the containers will pull the new run.sh file and start running them.
 
 The es_helper.py helps set up and interact with Elasticsearch.
 
-The main program is run_unfetter_analytic.py. This Python program will call the CAR analytic Python code you specify. Hereis a simple example: <strong>spark-submit run_unfetter_analytic.py -c CAR_2016_04_002.py -d day 1 -p</strong>
+The main program is run_unfetter_analytic.py. This Python program will call the CAR analytic Python code you specify. Here is a simple example: 
+<pre><code>
+spark-submit run_unfetter_analytic.py -c CAR_2016_04_002.py -d day 1 -p
+</code></pre>
 
 This command will use spark-submit to run the "run_unfetter_analytic.py" program, which will load and execute CAR analytic CAR_2016_04_002 and will look through the last 24 hours of events.  It will push any alerts to Elasticsearch and also Unfetter-Discover.
 
